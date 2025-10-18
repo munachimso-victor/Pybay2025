@@ -1,0 +1,24 @@
+---
+# ==================================
+# PLATFORM GROUPS (Connection Info)
+# ==================================
+cisco_iosxe:
+  platform: cisco_xe
+  username: developer
+  password: C1sco12345
+
+cisco_nxos:
+  platform: cisco_nxos
+  username: admin
+  password: RG!_Yw200
+
+# ==================================
+# LOGICAL GROUPS (Custom Variables)
+# ==================================
+site_dc1:
+  data:
+    ntp_server: "10.1.1.2"
+
+site_dc2:
+  data:
+    ntp_server: "10.2.2.2"

@@ -1,0 +1,16 @@
+---
+cat8000v:
+  hostname: 10.10.20.48
+  groups:
+    - cisco_iosxe
+    - site_dc1
+  data:
+    loopback0_ip: "10.0.0.1"
+
+n9k:
+  hostname: 10.10.20.40
+  groups:
+    - cisco_nxos
+    - site_dc1
+  data:
+    loopback0_ip: "10.0.0.2"

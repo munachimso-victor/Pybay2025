@@ -1,0 +1,25 @@
+---
+devices:
+  cat8000v:
+    os: iosxe
+    type: router
+    connections:
+      cli:
+        protocol: ssh
+        ip: 10.10.20.48
+    credentials:
+      default:
+        username: developer
+        password: C1sco12345
+
+  n9k:
+    os: nxos
+    type: switch
+    connections:
+      cli:
+        protocol: ssh
+        ip: 10.10.20.40
+    credentials:
+      default:
+        username: admin
+        password: RG!_Yw200

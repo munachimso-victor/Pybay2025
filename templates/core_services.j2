@@ -1,0 +1,15 @@
+!
+! Core Services Configuration
+!
+ntp server {{ host['ntp_server'] }}
+!
+! Management Interface Configuration
+!
+interface Loopback0
+  description Management Interface | Configured by Python
+  {% if 'iosxr' in host.platform %}
+  ipv4 address {{ host['loopback0_ip'] }}/32
+  {% else %}
+  ip address {{ host['loopback0_ip'] }} 255.255.255.255
+  {% endif %}
+!
